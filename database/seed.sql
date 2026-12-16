@@ -88,3 +88,4 @@ VALUES
 
 ('Financial Management', 'Manage company finances',
  'Karim', 'advanced', 'en', 25, 280, NULL, 0, 'draft', NULL, 6);
+
